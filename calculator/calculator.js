@@ -1,5 +1,11 @@
 $(document).ready(function() {
 
+//FOOTER
+
+var year=new Date().getFullYear();
+
+$('footer').append(`<p>&copy; ` + year + ` Oren Fix. All rights reserved.</p><a href="https://orenfixmd.com" target="_blank">OrenFixMD.com</a>`);
+
 
 //BMI CALCULATOR
 
@@ -617,7 +623,7 @@ $(document).ready(function() {
 					$("#inputRetreat input[type='number']").removeClass("error");
 					$("#outputRetreat").addClass("border blueborder");
 					$("#resultRetreat").html("<b>RETREAT score: </b>" + retreat).css({"color":"black"});
-					$("#recRetreat").html("<br/><b>Surveillance recommendation: </b><br>" + surveillance).css({"color":"black"});
+					$("#recRetreat").html("<br/><b>Example surveillance recommendation: </b><br>" + surveillance).css({"color":"black"});
 				}
 	});
 	
