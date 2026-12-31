@@ -161,8 +161,8 @@ div#outputContainer {
 
 div#outputMeld, div#probabilityBox {
 	margin: .6em auto;
-	padding: .6em .8em;
-	width: 7em;
+	padding: .6em .7em; /* Change back to .6em .8em if adding MELD and MELD-Na outputs */
+	width: 6.5em; /* Change back to 7em if adding MELD and MELD-Na outputs */
 	border: 1px solid #3baae3;
 	border-radius: 6px;
 	line-height: 1.5em;
@@ -171,7 +171,7 @@ div#outputMeld, div#probabilityBox {
 	display: flex;
 	flex-direction: column;
 	justify-content: center;
-	min-height: 80px;
+/*	min-height: 80px; add this back if adding MELD and MELD-Na outputs */
 }
 
 div#probabilityBox {
