@@ -14,7 +14,7 @@ body, h1, h2, h3, p, footer {
 	padding: 1em;
 	font-weight: normal;
 	line-height: 1em;
-	min-width: 400px;
+	min-width: 340px;
 	max-width: 600px;
 }
 
@@ -91,14 +91,14 @@ fieldset.ui-controlgroup {
 .ui-field-contain > label,
 .ui-field-contain .ui-controlgroup-label {
 	float: left;
-	width: 65%; /* label width */
+	width: 60%; /* label width */
 	margin: .5em 2% 0 0;
 }
 
 .ui-field-contain > label ~ [class*="ui-"],
 .ui-field-contain .ui-controlgroup-controls {
 	float: right;
-	width: 25%; /* input box width */
+	width: 30%; /* input box width */
 	display: inline;
 	margin: 0 .5em;
 	-webkit-box-sizing: border-box;
