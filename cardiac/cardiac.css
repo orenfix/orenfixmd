@@ -1,0 +1,157 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&display=swap');
+
+body, h1, h2, h3, p, footer, input, select, textarea, button, .ui-btn {
+	font-family: 'Nunito Sans', arial, sans-serif;
+}
+
+body, h1, h2, h3, p, footer {
+	margin: 0;
+	padding: 0;	
+}
+
+.outerWrapper {
+	font-size: 100%;
+	padding: 1em;
+	font-weight: normal;
+	line-height: 1em;
+	min-width: 400px;
+	max-width: 600px;
+}
+
+h1 {
+	font-size: 1.8em;
+	font-weight: bold;
+	padding-bottom: .5em;
+	line-height: 1em;
+}
+
+h2 {
+	font-size: .9em;
+	font-weight: bold;
+	margin-bottom: 1.2em;
+}
+
+.legend {
+	font-size: .8em;
+	padding-top: .6em;
+}
+
+
+ul {
+	font-size: .8em;
+	margin: 0;
+	padding-left: 1.2em;
+}
+
+small {
+	font-size: .8em;
+}
+
+#outputCardiac {
+	margin: 1em;
+	border: 1px solid #7cb72f;
+	background-color: rgb(244,244,244);
+	padding: .6em .8em;
+	border-radius: 10px;
+	line-height: 1.2em;
+	border-color: #00b5ff;
+	box-shadow: 0 0 12px #00b5ff;
+}
+
+.ui-page-theme-a a {
+	font-weight: normal;
+}
+
+#label-height {
+	padding-top: 1.5em;
+}
+
+div.ui-select {
+	padding-bottom: 1em;
+}
+
+div.ui-input-text {
+	margin-bottom: 1em;
+}
+
+div.ui-field-contain {
+	border: 0;
+	margin: 1em 0 0 0;
+}
+
+.ui-field-contain:before, .ui-field-contain:after {
+	content: "";
+    display: table;
+}
+
+fieldset.ui-controlgroup {
+	padding-bottom: 1em; 
+}
+
+.ui-field-contain > label,
+.ui-field-contain .ui-controlgroup-label {
+	float: left;
+	width: 65%; /* label width */
+	margin: .5em 2% 0 0;
+}
+
+.ui-field-contain > label ~ [class*="ui-"],
+.ui-field-contain .ui-controlgroup-controls {
+	float: right;
+	width: 25%; /* input box width */
+	display: inline;
+	margin: 0 .5em;
+	-webkit-box-sizing: border-box;
+	-moz-box-sizing: border-box;
+	box-sizing: border-box; 
+}
+
+
+/**** COLORS ****/
+h1 {
+	color: #50d2ff;
+}
+
+h2 {
+	color: rgb(100,100,100);
+}
+
+.ui-page-theme-a a, .ui-page-theme-a a:visited {
+	color: #00b5ff;
+}
+
+.ui-shadow-inset.ui-focus, .ui-page-theme-a .ui-btn:focus, .ui-page-theme-a .ui-focus {
+	box-shadow: 0 0 12px #50d2ff;
+}
+
+.ui-page-theme-a .ui-btn, .ui-page-theme-a .ui-btn:visited {
+	color: #034763;
+}
+
+.ui-page-theme-a a, .ui-page-theme-a a:active, .ui-page-theme-a a:visited {
+	color: #50d2ff;
+	text-decoration: none;
+}
+
+.ui-page-theme-a a:hover {
+	color: #00b5ff;
+}
+
+.ui-page-theme-a .ui-btn.ui-btn-active {
+	background-color: #00b5ff;
+	border-color: #034763;
+}
+
+.ui-page-theme-a .ui-radio-on:after {
+	border-color: #00b5ff;
+}
+
+footer {
+	padding-top: .6em;
+	font-size: .9em;
+	border-top: 1px solid rgb(150,150,150);
+}
+
+footer p {
+	padding-bottom: 0.4em;
+}

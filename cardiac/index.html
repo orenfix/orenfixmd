@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang='en-US'>
+	<head>
+		<meta charset='UTF-8'>
+		<meta name="viewport" content="width=device-width, maximum-scale=1.0, minimum-scale=1.0, initial-scale=1.0" />
+		<meta name='apple-web-app-capable' content='yes' />
+		<link type='text/css' rel='apple-touch-icon' href='cardiac-web-app-icon.jpg' />
+		<link href="favicon.ico" rel="shortcut icon" type="images/x-icon" />
+		<!--[if lt IE 9]>
+			<script src="html5shiv.js"></script>
+		<![endif]-->		
+		<link rel="stylesheet" href="greenTheme.min.css">
+		<link rel="stylesheet" href="jquery.mobile.icons-1.4.5.min.css">
+		<link rel="stylesheet" href="jquery.mobile.structure-1.4.5.min.css">
+		<link href="fontawesome.min.css" rel="stylesheet" />
+		<link href="solid.min.css" rel="stylesheet" />
+		<link rel="stylesheet" href="cardiac.css">
+		<script type="text/javascript" src="jquery-1.11.2.min.js"></script>
+		<script type="text/javascript" src="jquery.mobile-1.4.5.min.js"></script>
+		<script type="text/javascript" src="cardiac.js"></script>
+		<script src='respond.min.js' type='text/javascript' ></script>
+		<title>Cardiac Evaluation</title>
+	<head>
+	<body>
+		<div class='outerWrapper'>
+			<h1>Cardiac Evaluation for Liver Transplantation</h1>
+			<h2>Example guidance on cardiac testing or interventions to consider for a liver transplant candidate being evaluated in the ambulatory or inpatient setting</h2>
+			<div class="input" id="inputCardiac">
+				<div data-role="fieldcontain">
+					<fieldset data-role='controlgroup' data-type='horizontal' data-mini='true'>
+						<legend>Age &lt;40 years?</legend>
+						<input type="radio" name="age" id='age-yes' value="yes" checked>
+						<label for='age-yes'>Yes</label>
+						<input type="radio" name="age" id='age-no' value="no">
+						<label for='age-no'>No</label>
+					</fieldset>
+				</div>
+				<div data-role="fieldcontain">
+					<fieldset data-role='controlgroup' data-type='horizontal' data-mini='true'>
+						<legend>Established CAD or equivalent?<p class='legend'><ul><li>Personal history of CAD or revascularization procedure</li><li>History of peripheral vascular disease or stroke</li><li>Abnormal ECG findings (eg, ischemic ST-T wave changes, Q waves, or new left bundle branch block)</li><li>Wall motion abnormalities found on echocardiogram</li><li>Symptoms consistent with ischemia</li></ul></p></legend>
+						<input type="radio" name="cad" id='cad-yes' value="yes">
+						<label for='cad-yes'>Yes</label>
+						<input type="radio" name="cad" id='cad-no' value="no" checked>
+						<label for='cad-no'>No</label>
+					</fieldset>
+				</div>
+				<div data-role="fieldcontain">
+					<fieldset data-role='controlgroup' data-type='horizontal' data-mini='true'>
+						<legend>Diabetes?</legend>
+						<input type="radio" name="diabetes" id='diabetes-yes' value="yes">
+						<label for='diabetes-yes'>Yes</label>
+						<input type="radio" name="diabetes" id='diabetes-no' value="no" checked>
+						<label for='diabetes-no'>No</label>
+					</fieldset>
+				</div>
+				<div data-role="fieldcontain">
+					<fieldset data-role='controlgroup' data-type='horizontal' data-mini='true'>
+						<legend>MASLD/MASH?</legend>
+						<input type="radio" name="masld" id='masld-yes' value="yes">
+						<label for='masld-yes'>Yes</label>
+						<input type="radio" name="masld" id='masld-no' value="no" checked>
+						<label for='masld-no'>No</label>
+					</fieldset>
+				</div>
+				<div data-role="fieldcontain">
+					<fieldset data-role='controlgroup' data-type='horizontal' data-mini='true'>
+						<legend>Hypertension or antihypertensive use or LVH?<p class='legend'>BP &gt;130/80 mmHg</p></legend>
+						<input type="radio" name="htn" id='htn-yes' value="yes">
+						<label for='htn-yes'>Yes</label>
+						<input type="radio" name="htn" id='htn-no' value="no" checked>
+						<label for='htn-no'>No</label>
+					</fieldset>
+				</div>
+				<div data-role="fieldcontain">
+					<fieldset data-role='controlgroup' data-type='horizontal' data-mini='true'>
+						<legend>Dyslipidemia?</legend>
+						<input type="radio" name="lipid" id='lipid-yes' value="yes">
+						<label for='lipid-yes'>Yes</label>
+						<input type="radio" name="lipid" id='lipid-no' value="no" checked>
+						<label for='lipid-no'>No</label>
+					</fieldset>
+				</div>
+				<div data-role="fieldcontain">
+					<fieldset data-role='controlgroup' data-type='horizontal' data-mini='true'>
+						<legend>Family history of CAD?<p class='legend'>1st degree male relative &le;55 years or 1st degree female relative &le;65 years</p></legend>
+						<input type="radio" name="family" id='family-yes' value="yes">
+						<label for='family-yes'>Yes</label>
+						<input type="radio" name="family" id='family-no' value="no" checked>
+						<label for='family-no'>No</label>
+					</fieldset>
+				</div>
+				<div data-role="fieldcontain">
+					<fieldset data-role='controlgroup' data-type='horizontal' data-mini='true'>
+						<legend>Tobacco use in the last 10 years?</legend>
+						<input type="radio" name="tobacco" id='tobacco-yes' value="yes">
+						<label for='tobacco-yes'>Yes</label>
+						<input type="radio" name="tobacco" id='tobacco-no' value="no" checked>
+						<label for='tobacco-no'>No</label>
+					</fieldset>
+				</div>
+				<div data-role="fieldcontain">
+					<fieldset data-role='controlgroup' data-type='horizontal' data-mini='true'>
+						<legend>Eligible for Cardiac CTA?<p class='legend'>All of the following:<ul><li>eGFR &gt;30 mL/min or on RRT</li><li>BMI &lt;40 kg/m<sup>2</sup></li><li>Baseline heart rate &lt;100 bpm</li><li>Normal sinus rhythm</li><li>No significant coronary calcium on prior CT (if available)</li><li>Able to lay flat and hold breath for 10 sec</li></ul></p></legend>
+						<input type="radio" name="ccta" id='ccta-yes' value="yes" checked>
+						<label for='ccta-yes'>Yes</label>
+						<input type="radio" name="ccta" id='ccta-no' value="no">
+						<label for='ccta-no'>No</label>
+					</fieldset>
+				</div>
+				<div id="outputCardiac">
+				</div>
+				<footer></footer>
+			</div>
+		</div>
+	</body>
+</html>
